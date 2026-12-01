@@ -1,3 +1,4 @@
+# Demande la phrase à l'utilisateur, retire les espaces et la capitalisation
 phrase = input('Phrase : ').replace(' ', '').lower()
 
 frequences = {}
