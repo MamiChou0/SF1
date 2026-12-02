@@ -1,13 +1,15 @@
 potion = {'herbe', 'miel', 'cristal', 'eau'}
 
-ingredients_str = input("Ingrédients : ")
-ingredients_set = set(ingredients_str.split(","))
+# Mets la liste d'ingrédients dans un set
+ingredients = set(input("Ingrédients : ").split(","))
 
-if potion.issubset(ingredients_set):
+# Crée un set contenant les éléments manquants
+manquants = potion - ingredients
+
+# Affiche s'il manque des éléments et quels sont-ils, puis afiche ceux qui ne servent à rien
+if not manquants:
     print("Potion prête !")
 else:
-    manquants_set = potion - ingredients_set
-    print(f"Il manque : {", ".join(manquants_set)}")
-inutiles = ingredients_set - potion
+    print(f"Il manque : {", ".join(manquants)}")
+inutiles = ingredients - potion
 print(f"Inutiles : {", ".join(inutiles)}")
-

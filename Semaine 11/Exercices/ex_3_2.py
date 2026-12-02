@@ -3,6 +3,7 @@ phrase = input('Phrase : ').replace(' ', '').lower()
 
 frequences = {}
 
+# Ajoute chaque lettre et sa fréquence au dictionnaire
 for lettre in phrase:
     frequences[lettre] = frequences.get(lettre, 0) + 1
 
