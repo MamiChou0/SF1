@@ -1,5 +1,5 @@
 # Demande le nom ainsi que le prénom
-prenom = input('Prénom : ')
+prenom = input('Prénom : ').capitalize()
 nom = input('Nom : ')
 
 # Affiche le nom de dragon

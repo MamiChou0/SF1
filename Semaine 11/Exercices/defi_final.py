@@ -33,7 +33,7 @@ while essais >= 1:
     print(f'{mot_masque}\tEssayés : {essaye}\tEssais : {essais}')
 
     while True:
-        lettre_choisi = input('Lettre : ')
+        lettre_choisi = input('Lettre : ').lower()
         if len(lettre_choisi) == 1 and lettre_choisi.isalpha():
             if lettre_choisi not in mot and lettre_choisi not in essaye:
                 essais -= 1
@@ -41,4 +41,4 @@ while essais >= 1:
             break
         print("Entrez une seule lettre de l'alphabet")
 
-print('Vous avez perdu!')
+print('Vous avez perdu!\nLe mot était :', mot)
